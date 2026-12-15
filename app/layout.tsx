@@ -11,9 +11,6 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "반도체 × AI 발전 타임라인 — 문제, 해결, 그리고 다음 문제",
-  description:
-    "트랜지스터부터 HBM·LLM까지, 반도체와 AI가 각 시대의 문제를 어떻게 해결하고 새로운 병목을 낳았는지 한눈에 보는 블루프린트 타임라인.",
   keywords: [
     "반도체",
     "AI 반도체",
@@ -28,12 +25,25 @@ export const metadata: Metadata = {
     "TSMC",
   ],
   authors: [{ name: "nalm" }],
+  title: "반도체 × AI 발전 타임라인",
+  description: "트랜지스터에서 HBM·LLM까지, 문제와 해결, 새로운 병목의 흐름을 따라갑니다.",
+  alternates: {
+    canonical: "https://semiconductor-ai-timeline.vercel.app/",
+  },
   openGraph: {
-    title: "반도체 × AI 발전 타임라인",
-    description:
-      "문제 → 원리 → 해결 → 다음 문제. 반도체·AI 발전의 인과적 연쇄를 한눈에.",
     type: "website",
     locale: "ko_KR",
+    siteName: "nalm",
+    url: "https://semiconductor-ai-timeline.vercel.app/",
+    title: "반도체 × AI 발전 타임라인",
+    description: "트랜지스터에서 HBM·LLM까지, 문제와 해결, 새로운 병목의 흐름을 따라갑니다.",
+    images: [{"url": "https://www.nalm.info/assets/work-og/semiconductor-ai.png", "alt": "반도체 × AI 발전 타임라인"}],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "반도체 × AI 발전 타임라인",
+    description: "트랜지스터에서 HBM·LLM까지, 문제와 해결, 새로운 병목의 흐름을 따라갑니다.",
+    images: ["https://www.nalm.info/assets/work-og/semiconductor-ai.png"],
   },
 };
 
